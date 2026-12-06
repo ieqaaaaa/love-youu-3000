@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Anniversary Love 💕</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="unlockScreen">
+  <div class="iphone">
+    <div class="notif">💌 1 New Message From IeqaCantik</div>
+    <h1>Happy Anniversary 💕</h1>
+    <p>slide to unlock your surprise</p>
+
+    <div class="sliderBox">
+      <div id="sliderBtn">💖</div>
+      <span>Slide to unlock</span>
+    </div>
+  </div>
+</div>
+
+<div class="moon"></div>
+<div class="stars"></div>
+<canvas id="confetti"></canvas>
+<canvas id="fireworks"></canvas>
+
+<section class="page active" id="page1">
+  <div class="glass">
+    <h1 class="glow">Happy Anniversary My Love 💖</h1>
+
+    <div class="musicPlayer">
+      <img src="pic1.jpeg">
+      <div>
+        <h3>Our Love Song 🎵</h3>
+        <p>Playing for you...</p>
+        <div class="musicBar"><div id="musicProgress"></div></div>
+      </div>
+    </div>
+
+    <div class="photo-ring">
+      <img src="pic1.jpeg" class="mainimg">
+    </div>
+
+    <p id="typing"></p>
+
+    <button class="btn" onclick="goPage(2)">Open My Heart 💌</button>
+  </div>
+</section>
+
+<section class="page" id="page2">
+  <div class="glass big">
+    <h1 class="glow">Do You Love Me? 🥺</h1>
+
+    <div class="loveMeter">
+      <p>Love Meter 💕</p>
+      <div class="meter"><div></div></div>
+      <h3>100% 😭💖</h3>
+    </div>
+
+    <div class="btnarea">
+      <button class="btn" onclick="goPage(3)">YES 💕</button>
+      <button class="btn noBtn" id="noBtn">NO 😂</button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page3">
+  <div class="glass big">
+    <h1 class="glow">Memory Gallery 📸</h1>
+
+    <div class="polaroidWall">
+      <div class="polaroid"><img src="pic1.jpeg"><p>My favourite smile 💕</p></div>
+      <div class="polaroid"><img src="pic2.jpeg"><p>My handsome boy 🥺</p></div>
+      <div class="polaroid"><img src="pic3.jpeg"><p>My fav person ✨</p></div>
+    </div>
+
+    <button class="btn" onclick="goPage(4)">Next Surprise 🎂</button>
+  </div>
+</section>
+
+<section class="page" id="page4">
+  <div class="glass big">
+    <h1 class="glow">Make A Wish 🎂</h1>
+
+    <div class="cake" onclick="blowCandle()">
+      <div id="cakeFlame"></div>
+      <div class="candleStick"></div>
+      <div class="cakeTop"></div>
+      <div class="cakeBody"></div>
+    </div>
+
+    <p id="wishText">Click candle to blow it 🕯️</p>
+
+    <button class="btn" onclick="goPage(5)">Open Scratch Card 🎁</button>
+  </div>
+</section>
+
+<section class="page" id="page5">
+  <div class="glass big">
+    <h1 class="glow">Scratch Your Surprise 💌</h1>
+    <div class="scratchWrap">
+      <div class="scratchMsg">You are my favourite person in this world 💖</div>
+      <canvas id="scratchCanvas"></canvas>
+    </div>
+    <button class="btn" onclick="goPage(6)">Love Quiz 🧠💕</button>
+  </div>
+</section>
+
+<section class="page" id="page6">
+  <div class="glass big">
+    <h1 class="glow">Mini Love Quiz 💕</h1>
+    <p class="quizQ">Who is your first Love ?</p>
+
+    <button class="btn" onclick="correctQuiz()">Ieqa Cute 😭💖</button>
+    <button class="btn quizWrong" id="quizWrong">Someone else 😂</button>
+
+    <p id="quizResult"></p>
+
+    <button class="btn" onclick="goPage(7)">Next ✨</button>
+  </div>
+</section>
+
+<section class="page" id="page7">
+  <div class="glass big">
+    <h1 class="glow">3D Photo Cube 🫶</h1>
+
+    <div class="cubeScene">
+      <div class="cube">
+        <div class="face front"><img src="pic1.jpeg"></div>
+        <div class="face back"><img src="pic2.jpeg"></div>
+        <div class="face right"><img src="pic3.jpeg"></div>
+        <div class="face left"><img src="pic1.jpeg"></div>
+        <div class="face top"><img src="pic2.jpeg"></div>
+        <div class="face bottom"><img src="pic3.jpeg"></div>
+      </div>
+    </div>
+
+    <button class="btn" onclick="goPage(8)">Certificate 💌</button>
+  </div>
+</section>
+
+<section class="page" id="page8">
+  <div class="glass big">
+    <h1 class="glow">Certificate of Love 💖</h1>
+
+    <div class="certificate">
+      <h2>Certificate of Being My Favourite Person</h2>
+      <p>This certificate is proudly given to</p>
+      <h1>Mohd Nurudin 💕</h1>
+      <p>For being sweet, precious, and irreplaceable.</p>
+      <h3>Signed: Busyiroh Zulaiqa ✨</h3>
+    </div>
+
+    <button class="btn" onclick="goPage(9)">Final Question 💍</button>
+  </div>
+</section>
+
+<section class="page" id="page9">
+  <div class="glass big">
+    <h1 class="glow">Final Question 💍</h1>
+    <h2>Will you stay with me forever? 🥺💕</h2>
+
+    <div class="btnarea">
+      <button class="btn" onclick="finalYes()">Always 💖</button>
+      <button class="btn noBtn" id="foreverNo">No 😂</button>
+    </div>
+  </div>
+</section>
+
+<div id="finalScreen">
+  <h1>I LOVE YOU SO MUCH 💖</h1>
+  <p>Happy Anniversary, Semoga cepat kaya then cepat kawen ! 🥺✨</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
